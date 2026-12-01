@@ -32,6 +32,7 @@ public class AIMusicGenerateResponse {
 
     private String finalPrompt;
     private Double generationTimeSec;
+    private Integer batchSize;
 
     // HTTP Body
     private String filename;        // ISBN_Chapter.wav
